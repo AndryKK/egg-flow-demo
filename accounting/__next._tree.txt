@@ -6,4 +6,4 @@
 :HL["/egg-flow-demo/_next/static/media/6e342921ee4dcd9d-s.p.2tuy5pz7dlieh.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"accounting","h":96,"c":"$Q2"}]]
-0:{"b":"wMk26ux6b2Q1n6mH5IGs0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"j5M0AP_fFV_ntYjQEYhwF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
